@@ -1,0 +1,12 @@
+1.bagun tidur 
+2.menyiapkan baju,celana dan alat-alat buat kesekolah
+3.mandi
+4.memakai baju,celana
+5.siapkan tas 
+6.masukkan alat-alat sekolah ke tas
+7.membawa tas
+8.berangkat kesekolah
+9.nyampe kesekolah 
+10.masuk ke kelas
+11.menunggu dipanggil usdatz/ustazah
+12.udah selesai 
